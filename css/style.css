@@ -1,0 +1,15 @@
+h1 {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+button {
+  padding: 25px 65px;
+  font-size: 13px;
+  color: white;
+  background-color: blue;
+  transition: all 0.5s;
+}
+
+button:hover {
+  background-color: green;
+}
